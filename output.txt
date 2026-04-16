@@ -1,0 +1,19 @@
+Processing: IR 33 
+Processing: IR 57 
+Processing: IL 85
+Processing: IR 94
+Processing: PF
+ 94  57  33  85 
+Processing: D 57
+the node  57 has been deleted
+Processing: D 33
+the node  33 has been deleted
+Processing: D 33
+the item  33 has not been found
+Processing: IL 22
+Processing: D 95
+the item  95 has not been found
+Processing: PF
+ 94  85  22 
+Processing: PL
+ 22  85  94 
